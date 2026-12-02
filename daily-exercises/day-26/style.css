@@ -1,4 +1,4 @@
-/* Day 26 TODO: add readable spacing, wrapping, and responsive layout. */
+
 
 .container {
   width: 100%;
@@ -10,7 +10,7 @@
 form {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem 1rem; /* row-gap column-gap */
+  gap: 0.75rem 1rem; 
   align-items: center;
 }
 
@@ -22,7 +22,7 @@ label {
 
 input {
   flex: 1 1 220px;
-  min-width: 0; /* prevents flex child overflow */
+  min-width: 0; 
   padding: 0.6rem 0.75rem;
   line-height: 1.4;
 }
@@ -38,12 +38,9 @@ button {
   flex: 1 0 100%;
   margin: 0.25rem 0 0;
   line-height: 1.5;
-  overflow-wrap: anywhere; /* handles long unbroken strings/URLs */
+  overflow-wrap: anywhere; 
 }
 
-
-
-/* TODO: give keyboard focus a clearly visible style. */
 
 :where(a, button, input, select, textarea, [tabindex]):focus-visible {
   outline: 2px solid #ffffff;
@@ -51,8 +48,6 @@ button {
   box-shadow: 0 0 0 4px #1d4ed8;
 }
 
-
-/* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
 
 @media (max-width: 1280px) {
   .container {

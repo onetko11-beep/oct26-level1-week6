@@ -11,5 +11,5 @@ form.addEventListener('submit', (event) => {
     return;
   }
 
-  feedback.textContent = `You're in, ${playerName}! See you on the golf course.`;
+  feedback.textContent = `You're in, ${playerName}! See you on the golf course.`;input.value = '';
 });
