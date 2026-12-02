@@ -53,3 +53,9 @@ button {
 
 
 /* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+
+@media (max-width: 1280px) {
+  .container {
+    padding-inline: 0.5rem;
+  }
+}   
