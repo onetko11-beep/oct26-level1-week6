@@ -3,15 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 26 — incomplete starter</title>
+  <title>Day 26 —  Playing Golf</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>Day 26 — TODO: Gonna make some forms</h1></header>
+  <header><h1>Day 26 — TODO: Gonna play some golf in the cold.</h1></header>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
-    <!-- TODO: build the required semantic content and accessible controls/results. -->
+    <p>Who is crazy enough to play golf in the cold? Are you game enough to take the challenge?</p>
+    <!-- TODO: build the required semantic content and accessibl
+     e controls/results. -->
+
+     <form id="golf-form">
+       <label for="player-name">Your Name:</label>
+       <input type="text" id="player-name" name="player-name" required>
+       <button type="submit">Sign Up for Golf</button>
+     </form>
+     <p id="feedback" role="status"></p>
   </main>
   <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
 </body>
