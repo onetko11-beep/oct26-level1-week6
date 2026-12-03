@@ -3,18 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 27 — incomplete starter</title>
+  <title>Day 27 — Books I love</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>Books I love</h1></header>
+  <header>
+    <h1>Books I love</h1>
+  </header>
+
   <main>
     <p>Today we are going to build a simple list of book recommendations.</p>
-<!-- TODO: build the required semantic content and accessible controls/results. -->
-      <ul id="item-list"></ul>
-      <p id="status-message" aria-live="polite"></p>
+
+    <section aria-labelledby="add-book">
+      <h2 id="add-book">Add a book</h2>
+      <form id="book-form">
+        <label for="book-title">Book title:</label>
+        <input type="text" id="book-title" name="book-title" required>
+        <button type="submit">Add book</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="book-list-heading">
+      <h2 id="book-list-heading">Recommended books</h2>
+      <p id="status-message" role="status" aria-live="polite">Waiting for list...</p>
+      <ul id="item-list" aria-labelledby="book-list-heading"></ul>
+    </section>
   </main>
-  <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
+
+  <footer>
+    <p><a href="../index.html">Back to daily exercises</a></p>
+  </footer>
 </body>
 </html>
+  
