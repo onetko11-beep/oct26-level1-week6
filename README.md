@@ -4,9 +4,9 @@ This starter is intentionally incomplete. Replace TODOs with your own work and a
 
 **Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
 
-**Student repository:** TODO: `https://github.com/YOUR-USERNAME/level1-week6`
+**Student repository:** `https://github.com/onetko11-beep/oct26-level1-week6`
 
-**Live mini-project:** TODO: `https://YOUR-USERNAME.github.io/level1-week6/mini-project/`
+**Live mini-project:** `https://onetko11-beep.github.io/oct26-level1-week6/mini-project/`
 
 ## Start here
 
@@ -38,7 +38,7 @@ Open [the landing page](index.html) from Finder/File Explorer in your browser. F
 
 Publish **your student repository** using GitHub Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The root `index.html` links to `mini-project/`; that folder's `index.html` is the app.
 
-- Actual live mini-project URL: TODO
+- Actual live mini-project URL: `https://onetko11-beep.github.io/oct26-level1-week6/mini-project/`
 - Deployment source: TODO: verify `main`, `/ (root)`
 - Source-code commit tested on Pages (hash or commit URL): TODO
 - Date of deployed checks: TODO
