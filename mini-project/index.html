@@ -3,32 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Level 1 — Week 6</title>
+  <title>Fictional Workshop Finder</title>
   <style>
     body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 48rem; margin: auto; padding: 1.25rem; }
     a { color: #164aa0; overflow-wrap: anywhere; }
     a:focus-visible { outline: 3px solid #a64b00; outline-offset: 4px; }
+    form { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; }
+    label { width: 100%; }
+    input { min-width: 14rem; }
+    article { border-bottom: 1px solid #ccc; padding: 0.5rem 0; }
   </style>
 </head>
 <body>
-  <header><h1>Level 1 — Week 6</h1></header>
+  <header>
+    <h1>Fictional Workshop Finder</h1>
+  </header>
   <main>
-    <p>Browser forms, collections, and a fictional workshop finder.</p>
-    <nav aria-label="Week 6 work">
-      <ul>
-        <li><a href="daily-exercises/index.html">Assignment 1: Daily exercises</a></li>
-        <li><a href="mini-project/index.html">Assignment 2: Workshop finder</a></li>
-      </ul>
-    </nav>
+    <p>Search a fictional collection of three workshops.</p>
 
-    <form id="welcome-form">
-      <label for="nickname-input">Fictional nickname</label>
-      <input id="nickname-input" type="text" autocomplete="off">
-      <button type="submit">Show welcome</button>
+    <form id="search-form">
+      <label for="search-input">Workshop title or topic</label>
+      <input id="search-input" type="search" autocomplete="off" placeholder="Try painting or clay">
+      <button type="submit">Search</button>
+      <button type="button" id="show-all-button">Show all</button>
     </form>
-    <p id="welcome-message" aria-live="polite">Enter a fictional nickname.</p>
 
-    <p>The exercise pages begin as incomplete starters. Complete and test them before submission.</p>
+    <p id="search-status" role="status" aria-live="polite">Showing 3 workshops.</p>
+    <section id="search-results" aria-label="Workshop results"></section>
+
+    <nav aria-label="Week 6 work">
+      <p><a href="../index.html">Back to Week 6 landing page</a></p>
+    </nav>
   </main>
   <footer><p>Use fictional content only.</p></footer>
 
